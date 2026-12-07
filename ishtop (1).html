@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IshTop.uz — O‘zbekistondagi vakansiyalar</title>
+<meta name="description" content="O‘zbekistondagi vakansiyalar orasidan o‘zingizga mos ishni toping.">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#0f1c36;--muted:#5b6785;--line:#e3e8f1;--pri:#142B52;--brand:#3478F6;--ok:#16794a;--bad:#c62828;--r:16px}
+[data-t=dark]{--bg:#0b1426;--card:#111d36;--ink:#eef2fa;--muted:#9aa7c2;--line:#22304f;--pri:#3478F6;--ok:#4cc38a;--bad:#ff7a7a}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}.w{max-width:1100px;margin:0 auto;padding:0 18px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;gap:14px;height:64px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:8px}.logo i{font-style:normal;background:var(--brand);color:#fff;width:34px;height:34px;border-radius:11px;display:grid;place-items:center}.logo b{color:var(--brand)}
+nav{display:flex;gap:4px;margin-left:12px;flex:1}nav a{padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:500}nav a:hover,nav a.on{background:var(--bg);color:var(--ink)}
+.btn{border:0;border-radius:12px;padding:10px 18px;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;background:var(--pri);color:#fff;display:inline-block;transition:.15s}.btn:hover{opacity:.9}
+.btn.b{background:var(--brand)}.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn.s{padding:6px 12px;font-size:13px}.btn.d{background:var(--bad)}.btn.g{background:var(--ok)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero{background:var(--pri);color:#fff;padding:64px 0 90px}[data-t=dark] .hero{background:#10224a}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 12px;max-width:700px}.hero p{color:#c9d6f2;margin:0 0 28px;font-size:18px}
+.sb{background:var(--card);color:var(--ink);border-radius:20px;padding:12px;display:grid;grid-template-columns:2fr 1.3fr 1.3fr auto;gap:10px;box-shadow:0 14px 40px #0004}
+.stats{display:flex;gap:40px;margin-top:34px;flex-wrap:wrap}.stats b{font-size:30px;display:block}.stats span{color:#c9d6f2;font-size:14px}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+label{font-size:14px;font-weight:600;display:block;margin:12px 0 5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:22px;margin:28px 0}
+.job{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px;cursor:pointer;transition:.15s}.job:hover{border-color:var(--brand);box-shadow:0 6px 22px #3478f620}
+.av{width:52px;height:52px;border-radius:14px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.job h3{margin:0 0 2px;font-size:18px}.m{color:var(--muted);font-size:14px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.tag{background:var(--bg);border-radius:99px;padding:3px 11px;font-size:13px;color:var(--muted)}
+.sal{font-weight:700;color:var(--pri)}[data-t=dark] .sal{color:#8db3ff}
+h2{margin:30px 0 14px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sp{flex:1}
+.st{padding:3px 10px;border-radius:99px;font-size:12px;font-weight:700;background:var(--bg)}.st.approved,.st.hired{color:var(--ok)}.st.rejected{color:var(--bad)}.st.pending,.st.new{color:#b7791f}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+.auth{max-width:440px;margin:50px auto}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;display:none;z-index:9}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;margin-top:40px}
+ul.l{padding-left:20px;margin:6px 0}
+@media(max-width:800px){.sb{grid-template-columns:1fr}.grid{grid-template-columns:1fr}nav{order:3;flex-basis:100%;margin:0;overflow-x:auto}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.av img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.hero{background:linear-gradient(135deg,#142B52 0%,#1f4a9a 100%)!important}
+</style>
+</head>
+<body>
+<header><div class="w nav"><a class="logo" href="#/"><i>I</i><span>IshTop<b>.uz</b></span></a>
+<nav><a href="#/" data-r="">Bosh sahifa</a><a href="#/jobs" data-r="jobs">Ish qidirish</a><a href="#/companies" data-r="companies">Kompaniyalar</a><a href="#/cv" data-r="cv">CV yaratish</a></nav>
+<button class="btn o s" onclick="theme()" aria-label="Mavzuni almashtirish">◐</button><button class="btn o s" onclick="lang()" id="lg" aria-label="Til"></button><span id="auth" class="row"></span></div></header>
+<main id="app"></main>
+<footer><div class="w row"><span>© <span id="y"></span> IshTop.uz</span><span class="sp"></span><a href="https://t.me/ishtop_uz" target="_blank" rel="noopener">Telegram</a></div></footer>
+<div id="toast" role="status"></div>
+<script>
+const K='ishtop_v1',CITIES=['Toshkent','Samarqand','Buxoro','Andijon','Farg‘ona','Namangan','Qarshi','Nukus'],
+TYPES={full:'To‘liq stavka',part:'Yarim stavka',remote:'Masofaviy',freelance:'Freelance'},
+EXP={none:'Tajribasiz','1-3':'1–3 yil','3-5':'3–5 yil','5+':'5+ yil'},
+ST={new:'Yangi',viewed:'Ko‘rildi',shortlisted:'Tanlandi',rejected:'Rad etildi',hired:'Ishga olindi'},
+VS={pending:'Kutilmoqda',approved:'Tasdiqlangan',rejected:'Rad etilgan'};
+const av=j=>{const o=db.users.find(x=>x.id===j.owner);return o&&o.logo?`<div class="av"><img src="${o.logo}" alt=""></div>`:`<div class="av">${esc((j.company||'?')[0])}</div>`};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>new Date().toISOString().slice(0,10),uid=()=>Math.random().toString(36).slice(2,10);
+let db;try{db=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(!db){const d=(n)=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+db={users:[{id:'admin',role:'admin',first:'Admin',last:'IshTop',email:'admin@ishtop.uz',pass:'admin12345'},{id:'demo',role:'employer',first:'Demo',last:'Kompaniya',email:'demo@ishtop.uz',pass:'demo12345',company:'Namuna Tech'}],
+jobs:[
+['Frontend dasturchi','Namuna Tech','Toshkent','full','1-3',6000000,10000000,'React va TypeScript bilan veb-ilovalar yaratish.'],
+['SMM mutaxassisi','Namuna Tech','Samarqand','remote','none',3000000,5000000,'Ijtimoiy tarmoqlarda brend sahifalarini yuritish.'],
+['Buxgalter','Namuna Tech','Buxoro','part','3-5',4000000,6000000,'Hisob-kitoblar va soliq hisobotlarini yuritish.'],
+['Sotuv menejeri','Namuna Tech','Andijon','full','none',3500000,7000000,'Mijozlar bilan ishlash va shartnomalar tuzish.'],
+['Grafik dizayner','Namuna Tech','Toshkent','freelance','1-3',2000000,6000000,'Banner, logotip va post dizaynlari.']
+].map((j,i)=>({id:'s'+i,owner:'demo',title:j[0],company:j[1],city:j[2],type:j[3],exp:j[4],min:j[5],max:j[6],desc:j[7],tasks:'Kundalik vazifalarni bajarish\nJamoa bilan hamkorlik',req:'Mas’uliyatlilik\nO‘zbek va rus tillarini bilish',offer:'Rasmiy ishga qabul\nO‘sish imkoniyati',status:'approved',date:d(i)})),
+apps:[],saved:[],ses:null,reports:[]};sv()}
+function sv(){try{localStorage.setItem(K,JSON.stringify(db))}catch(e){toast('Xotira to‘ldi: fayl hajmini kamaytiring')}}
+const me=()=>db.users.find(u=>u.id===db.ses),$=s=>document.querySelector(s);
+function toast(t){const e=$('#toast');e.textContent=L==='ru'?T(t):t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)}
+function theme(){const d=document.documentElement.dataset.t==='dark'?'':'dark';document.documentElement.dataset.t=d;try{localStorage.setItem('ishtop_t',d)}catch(e){}}
+try{document.documentElement.dataset.t=localStorage.getItem('ishtop_t')||''}catch(e){}
+$('#y').textContent=new Date().getFullYear();
+const sal=j=>j.min||j.max?`${j.min?(+j.min).toLocaleString('ru'):''}${j.min&&j.max?' – ':''}${j.max?(+j.max).toLocaleString('ru'):''} so‘m`:'Kelishiladi';
+const live=()=>db.jobs.filter(j=>j.status==='approved');
+const lines=t=>'<ul class="l">'+String(t||'').split('\n').filter(x=>x.trim()).map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';
+const opts=(o,sel,all)=>(all?`<option value="">${all}</option>`:'')+(Array.isArray(o)?o.map(x=>[x,x]):Object.entries(o)).map(([k,v])=>`<option value="${esc(k)}"${k===sel?' selected':''}>${esc(v)}</option>`).join('');
+function jobCard(j){return `<div class="card job" onclick="location.hash='#/job/${j.id}'" tabindex="0" onkeydown="if(event.key==='Enter')location.hash='#/job/${j.id}'">${av(j)}<div class="sp"><h3>${esc(j.title)}</h3><div class="m">${esc(j.company)} · ${esc(j.city)}</div><div class="tags"><span class="sal">${sal(j)}</span><span class="tag">${TYPES[j.type]}</span><span class="tag">${EXP[j.exp]}</span><span class="tag">${j.date}</span></div></div><span class="btn o s">Batafsil ko‘rish</span></div>`}
+let F={q:'',city:'',type:'',exp:'',min:''};
+function route(){const h=location.hash.slice(1)||'/',[,p='',id]=h.split('/'),u=me();
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===p));
+$('#auth').innerHTML=u?`<a class="btn b s" href="#/me">Kabinet</a><button class="btn o s" onclick="logout()">Chiqish</button>`:`<a class="btn o s" href="#/login">Kirish</a><a class="btn b s" href="#/register">Ro‘yxatdan o‘tish</a>`;
+const V={'':home,jobs,job:()=>job(id),companies,cv,login:loginV,register:regV,me:cab,post:()=>postV(id)};
+$('#app').innerHTML=(V[p]||home)();window.scrollTo(0,0);if(p==='jobs')draw();if(p==='cv')cvp();seo(p,id);tr()}
+addEventListener('hashchange',route);
+function home(){const hired=db.apps.filter(a=>a.status==='hired').length,cos=new Set(db.jobs.map(j=>j.company)).size;
+return `<section class="hero"><div class="w"><h1>Orzuingizdagi ishni bugun toping!</h1><p>O‘zbekistondagi minglab vakansiyalar orasidan o‘zingizga mos ishni toping.</p>
+<form class="sb" onsubmit="event.preventDefault();F.q=this.q.value;F.city=this.c.value;F.type=this.t.value;location.hash='#/jobs'"><input name="q" placeholder="Lavozim yoki kasb" aria-label="Lavozim"><select name="c" aria-label="Shahar">${opts(CITIES,'','Barcha hududlar')}</select><select name="t" aria-label="Ish turi">${opts(TYPES,'','Ish turi')}</select><button class="btn b">Qidirish</button></form>
+<div class="stats"><div><b>${live().length}</b><span>Faol vakansiyalar</span></div><div><b>${cos}</b><span>Kompaniyalar</span></div><div><b>${hired}</b><span>Ish topganlar</span></div></div></div></section>
+<div class="w"><h2>Yangi vakansiyalar</h2>${live().slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5).map(jobCard).join('')||'<p class="m">Hozircha vakansiya yo‘q.</p>'}<a class="btn o" href="#/jobs">Barcha vakansiyalar</a></div>`}
+function jobs(){return `<div class="w grid"><aside class="card" style="align-self:start"><b>Filtrlar</b>
+<label>Qidiruv</label><input id="fq" value="${esc(F.q)}" oninput="F.q=this.value;draw()" placeholder="Lavozim yoki kompaniya">
+<label>Hudud</label><select onchange="F.city=this.value;draw()">${opts(CITIES,F.city,'Barchasi')}</select>
+<label>Ish turi</label><select onchange="F.type=this.value;draw()">${opts(TYPES,F.type,'Barchasi')}</select>
+<label>Tajriba</label><select onchange="F.exp=this.value;draw()">${opts(EXP,F.exp,'Barchasi')}</select>
+<label>Minimal maosh (so‘m)</label><input type="number" min="0" step="500000" value="${esc(F.min)}" oninput="F.min=this.value;draw()">
+<button class="btn o s" style="margin-top:14px" onclick="F={q:'',city:'',type:'',exp:'',min:''};route()">Tozalash</button></aside><section><div class="row" style="margin-bottom:12px"><div id="cnt" class="m sp"></div><select style="width:auto" aria-label="Saralash" onchange="F.sort=this.value;draw()">${opts({new:'Yangilari avval',sal:'Maosh bo‘yicha'},F.sort||'new')}</select></div><div id="list"></div></section></div>`}
+function draw(){const q=F.q.toLowerCase(),r=live().filter(j=>(!q||(j.title+' '+j.company).toLowerCase().includes(q))&&(!F.city||j.city===F.city)&&(!F.type||j.type===F.type)&&(!F.exp||j.exp===F.exp)&&(!F.min||(+j.max||+j.min||0)>=+F.min)).sort((a,b)=>F.sort==='sal'?(+b.max||+b.min||0)-(+a.max||+a.min||0):b.date.localeCompare(a.date));
+$('#cnt').textContent=r.length+' ta vakansiya topildi';const sh=r.slice(0,F.n||10);$('#list').innerHTML=(sh.map(jobCard).join('')||'<div class="card m">Hech narsa topilmadi. Filtrlarni o‘zgartirib ko‘ring.</div>')+(r.length>sh.length?`<button class="btn o" onclick="F.n=(F.n||10)+10;draw()">Ko‘proq ko‘rsatish</button>`:'');tr($('#cnt'));tr($('#list'))}
+function job(id){const j=db.jobs.find(x=>x.id===id),u=me();if(!j||(j.status!=='approved'&&!(u&&(u.role==='admin'||u.id===j.owner))))return '<div class="w"><h2>Vakansiya topilmadi</h2></div>';
+const sv_=u&&db.saved.some(s=>s.u===u.id&&s.j===id),ap=u&&db.apps.some(a=>a.u===u.id&&a.j===id),url=encodeURIComponent(location.href.split('#')[0]+'#/job/'+id);
+return `<div class="w" style="max-width:820px"><div class="card" style="margin-top:28px"><div class="row">${av(j)}<div class="sp"><h1 style="margin:0;font-size:26px">${esc(j.title)}</h1><div class="m">${esc(j.company)} · ${esc(j.city)} · ${j.date}</div></div>${j.status!=='approved'?`<span class="st ${j.status}">${VS[j.status]}</span>`:''}</div>
+<div class="tags"><span class="sal">${sal(j)}</span><span class="tag">${TYPES[j.type]}</span><span class="tag">${EXP[j.exp]}</span></div>
+<h2>Ish haqida</h2><p>${esc(j.desc)}</p><h2>Vazifalar</h2>${lines(j.tasks)}<h2>Talablar</h2>${lines(j.req)}<h2>Taklif qilinadi</h2>${lines(j.offer)}
+<h2>Kompaniya haqida</h2><p class="m">${esc(j.company)} — ${esc(j.city)} shahridagi ish beruvchi.</p>
+<div class="row" style="margin-top:20px"><button class="btn b" onclick="apply('${id}')" ${ap?'disabled':''}>${ap?'Ariza yuborilgan':'Ariza yuborish'}</button><button class="btn o" onclick="save('${id}')">${sv_?'Saqlangan ✓':'Saqlab qo‘yish'}</button>
+<a class="btn o" target="_blank" rel="noopener" href="https://t.me/share/url?url=${url}&text=${encodeURIComponent(j.title+' — IshTop.uz')}">Telegramda ulashish</a><button class="btn o" onclick="report('${id}')">Shikoyat</button></div></div></div>`}
+function companies(){const m={};db.jobs.filter(j=>j.status==='approved').forEach(j=>(m[j.company]??={n:0,c:j.city}).n++);
+return `<div class="w"><h2>Kompaniyalar</h2>${Object.entries(m).map(([k,v])=>`<div class="card job" onclick="F={q:'${esc(k).replace(/'/g,'')}',city:'',type:'',exp:'',min:''};location.hash='#/jobs'"><div class="av">${esc(k[0])}</div><div class="sp"><h3>${esc(k)}</h3><div class="m">${esc(v.c)} · ${v.n} ta vakansiya</div></div></div>`).join('')||'<p class="m">Hozircha kompaniya yo‘q.</p>'}</div>`}
+function authF(t,extra,btn,fn){return `<div class="w"><form class="card auth" onsubmit="return ${fn}(event)"><h1 style="margin:0">${t}</h1>${extra}<label>Elektron pochta</label><input name="email" type="email" required><label>Parol</label><input name="pass" type="password" minlength="8" required><div id="err" style="color:var(--bad);margin-top:10px"></div><button class="btn b" style="width:100%;margin-top:16px">${btn}</button></form></div>`}
+const loginV=()=>authF('Kirish','','Kirish','doLogin'),
+regV=()=>authF('Ro‘yxatdan o‘tish',`<div class="two"><div><label>Ism</label><input name="first" required></div><div><label>Familiya</label><input name="last" required></div></div><label>Telefon</label><input name="phone" placeholder="+998 90 123 45 67"><label>Men</label><select name="role"><option value="seeker">Ish qidiruvchiman</option><option value="employer">Ish beruvchiman</option></select>`,'Ro‘yxatdan o‘tish','doReg');
+function doLogin(e){e.preventDefault();const f=new FormData(e.target),u=db.users.find(x=>x.email===f.get('email').trim().toLowerCase()&&x.pass===f.get('pass'));if(!u){$('#err').textContent='Elektron pochta yoki parol noto‘g‘ri';return false}db.ses=u.id;sv();location.hash='#/me';return false}
+function doReg(e){e.preventDefault();const f=new FormData(e.target),em=f.get('email').trim().toLowerCase();if(db.users.some(x=>x.email===em)){$('#err').textContent='Bu pochta allaqachon ro‘yxatdan o‘tgan';return false}
+const u={id:uid(),role:f.get('role'),first:f.get('first').trim(),last:f.get('last').trim(),phone:f.get('phone').trim(),email:em,pass:f.get('pass')};db.users.push(u);db.ses=u.id;sv();location.hash='#/me';return false}
+function logout(){db.ses=null;sv();location.hash='#/'}
+function need(){if(!me()){toast('Avval tizimga kiring');location.hash='#/login';return false}return true}
+function apply(id){if(!need())return;const u=me();if(u.role!=='seeker')return toast('Faqat ish qidiruvchilar ariza yubora oladi');
+if(!(u.profession||u.about))toast('Profilingizni to‘ldirsangiz, imkoniyatingiz oshadi');const m=prompt('Hamroh xat (ixtiyoriy):');if(m===null)return;db.apps.push({id:uid(),j:id,u:u.id,status:'new',date:today(),cover:m.trim()});sv();toast('Ariza yuborildi');route()}
+function wd(id){if(confirm('Arizani qaytarib olasizmi?')){db.apps=db.apps.filter(a=>a.id!==id);sv();route()}}
+function save(id){if(!need())return;const u=me(),i=db.saved.findIndex(s=>s.u===u.id&&s.j===id);i<0?db.saved.push({u:u.id,j:id}):db.saved.splice(i,1);sv();route()}
+function report(id){if(!need())return;const r=prompt('Shikoyat sababi:');if(r&&r.trim()){db.reports.push({id:uid(),j:id,u:me().id,reason:r.trim(),date:today()});sv();toast('Shikoyat yuborildi')}}
+function cab(){const u=me();if(!u){location.hash='#/login';return ''}return u.role==='admin'?adminV():u.role==='employer'?empV(u):seekV(u)}
+function seekV(u){const my=db.apps.filter(a=>a.u===u.id),sa=db.saved.filter(s=>s.u===u.id);const jn=id=>db.jobs.find(j=>j.id===id);
+return `<div class="w"><h2>Salom, ${esc(u.first)}!</h2><form class="card" onsubmit="return saveProf(event)"><b>Profil</b><div class="two"><div><label>Ism</label><input name="first" value="${esc(u.first)}" required></div><div><label>Familiya</label><input name="last" value="${esc(u.last)}" required></div><div><label>Telefon</label><input name="phone" value="${esc(u.phone)}"></div><div><label>Kasb</label><input name="profession" value="${esc(u.profession)}"></div><div><label>Tajriba (yil)</label><input name="exp" type="number" min="0" value="${esc(u.exp)}"></div><div><label>Ta’lim</label><input name="edu" value="${esc(u.edu)}"></div></div><label>O‘zim haqimda / CV matni</label><textarea name="about" rows="4">${esc(u.about)}</textarea><label>CV fayli (PDF, 1 MB gacha)</label><input type="file" accept="application/pdf" onchange="cvf(this)">${u.cvf?`<div class="m">Yuklangan: ${esc(u.cvn)}</div>`:''}<button class="btn b" style="margin-top:14px">Saqlash</button> <a class="btn o" href="#/cv">CV yaratish</a></form>
+<h2>Yuborilgan arizalar (${my.length})</h2><div class="card">${my.length?`<table>${my.map(a=>{const j=jn(a.j);return j?`<tr><td><a href="#/job/${j.id}"><b>${esc(j.title)}</b></a><div class="m">${esc(j.company)}</div></td><td>${a.date}</td><td><span class="st ${a.status}">${ST[a.status]}</span></td><td><button class="btn o s" onclick="wd('${a.id}')">Qaytarib olish</button></td></tr>`:''}).join('')}</table>`:'<span class="m">Hali ariza yubormagansiz.</span>'}</div>
+<h2>Saqlangan vakansiyalar (${sa.length})</h2>${sa.map(s=>jn(s.j)).filter(Boolean).map(jobCard).join('')||'<div class="card m">Saqlangan vakansiya yo‘q.</div>'}</div>`}
+function saveProf(e){e.preventDefault();const f=new FormData(e.target),u=me();Object.assign(u,{first:f.get('first').trim(),last:f.get('last').trim(),phone:f.get('phone').trim(),profession:f.get('profession').trim(),exp:f.get('exp'),edu:f.get('edu').trim(),about:f.get('about').trim()});sv();toast('Profil saqlandi');return false}
+function empV(u){const mine=db.jobs.filter(j=>j.owner===u.id);
+return `<div class="w"><div class="row"><h2 class="sp">Ish beruvchi kabineti</h2><a class="btn b" href="#/post">+ Yangi vakansiya</a></div>
+<form class="card" onsubmit="return saveCo(event)"><label>Kompaniya nomi</label><div class="row"><input name="co" class="sp" value="${esc(u.company)}" required><button class="btn o">Saqlash</button></div><label>Logotip (PNG/JPG)</label><input type="file" accept="image/*" onchange="logo(this)"></form>
+${mine.map(j=>{const as=db.apps.filter(a=>a.j===j.id);return `<div class="card" style="margin-top:14px"><div class="row"><b class="sp">${esc(j.title)}</b><span class="st ${j.status}">${VS[j.status]}</span><a class="btn o s" href="#/post/${j.id}">Tahrirlash</a><button class="btn d s" onclick="delJob('${j.id}')">O‘chirish</button></div>
+<div class="m">Arizalar: ${as.length}</div>${as.length?`<table>${as.map(a=>{const p=db.users.find(x=>x.id===a.u)||{};return `<tr><td><b>${esc(p.first)} ${esc(p.last)}</b><div class="m">${esc(p.profession)} ${p.exp?'· '+esc(p.exp)+' yil':''}</div><div class="m">${esc(p.email)} ${esc(p.phone)}</div><div class="m">${esc(p.about)}</div>${a.cover?`<div class="m"><b>Hamroh xat:</b> ${esc(a.cover)}</div>`:''}${p.cvf?`<a class="btn o s" download="${esc(p.cvn)}" href="${p.cvf}">CV yuklab olish</a>`:''}</td><td><select onchange="setApp('${a.id}',this.value)">${opts(ST,a.status)}</select></td></tr>`}).join('')}</table>`:''}</div>`}).join('')||'<div class="card m" style="margin-top:14px">Hali vakansiya joylashtirmagansiz.</div>'}</div>`}
+function saveCo(e){e.preventDefault();const u=me(),n=new FormData(e.target).get('co').trim();u.company=n;db.jobs.filter(j=>j.owner===u.id).forEach(j=>j.company=n);sv();toast('Saqlandi');return false}
+function setApp(id,s){db.apps.find(a=>a.id===id).status=s;sv();toast('Holat o‘zgartirildi')}
+function delJob(id){if(confirm('Vakansiya o‘chirilsinmi?')){db.jobs=db.jobs.filter(j=>j.id!==id);db.apps=db.apps.filter(a=>a.j!==id);sv();route()}}
+function postV(id){const u=me();if(!u||u.role!=='employer'){return '<div class="w"><h2>Faqat ish beruvchilar uchun</h2></div>'}
+const j=db.jobs.find(x=>x.id===id&&x.owner===u.id)||{};
+return `<div class="w" style="max-width:720px"><form class="card" style="margin-top:28px" onsubmit="return savePost(event,'${j.id||''}')"><h1 style="margin:0">${j.id?'Vakansiyani tahrirlash':'Yangi vakansiya'}</h1>
+<label>Lavozim</label><input name="title" value="${esc(j.title)}" required minlength="3"><div class="two"><div><label>Hudud</label><select name="city">${opts(CITIES,j.city)}</select></div><div><label>Ish turi</label><select name="type">${opts(TYPES,j.type)}</select></div><div><label>Tajriba</label><select name="exp">${opts(EXP,j.exp)}</select></div><div><label>Kompaniya</label><input name="company" value="${esc(j.company||u.company)}" required></div><div><label>Maosh (dan)</label><input name="min" type="number" min="0" value="${esc(j.min)}"></div><div><label>Maosh (gacha)</label><input name="max" type="number" min="0" value="${esc(j.max)}"></div></div>
+<label>Ish haqida</label><textarea name="desc" rows="3" required>${esc(j.desc)}</textarea><label>Vazifalar (har biri yangi qatorda)</label><textarea name="tasks" rows="3">${esc(j.tasks)}</textarea><label>Talablar</label><textarea name="req" rows="3">${esc(j.req)}</textarea><label>Taklif qilinadi</label><textarea name="offer" rows="3">${esc(j.offer)}</textarea>
+<p class="m">Vakansiya admin tasdiqlagach saytda ko‘rinadi.</p><button class="btn b">Saqlash</button></form></div>`}
+function savePost(e,id){e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),u=me();if(f.min&&f.max&&+f.max<+f.min){toast('Maosh oralig‘i noto‘g‘ri');return false}
+const d={title:f.title.trim(),city:f.city,type:f.type,exp:f.exp,company:f.company.trim(),min:f.min,max:f.max,desc:f.desc.trim(),tasks:f.tasks,req:f.req,offer:f.offer,status:'pending'};
+if(id)Object.assign(db.jobs.find(j=>j.id===id),d);else db.jobs.push({id:uid(),owner:u.id,date:today(),...d});u.company=d.company;sv();toast('Saqlandi. Tasdiqlashni kuting');location.hash='#/me';return false}
+function adminV(){const U=db.users.length;
+return `<div class="w"><h2>Admin panel</h2><div class="row"><div class="card sp"><b style="font-size:26px">${U}</b><div class="m">Foydalanuvchilar</div></div><div class="card sp"><b style="font-size:26px">${db.jobs.length}</b><div class="m">Vakansiyalar</div></div><div class="card sp"><b style="font-size:26px">${db.apps.length}</b><div class="m">Arizalar</div></div><div class="card sp"><b style="font-size:26px">${db.reports.length}</b><div class="m">Shikoyatlar</div></div></div>
+<h2>Vakansiyalar</h2><div class="card"><table>${db.jobs.slice().sort((a,b)=>(a.status==='pending'?0:1)-(b.status==='pending'?0:1)).map(j=>`<tr><td><a href="#/job/${j.id}"><b>${esc(j.title)}</b></a><div class="m">${esc(j.company)}</div></td><td><span class="st ${j.status}">${VS[j.status]}</span></td><td class="row"><button class="btn g s" onclick="setJob('${j.id}','approved')">Tasdiqlash</button><button class="btn o s" onclick="setJob('${j.id}','rejected')">Rad etish</button><button class="btn d s" onclick="delJob('${j.id}')">O‘chirish</button></td></tr>`).join('')}</table></div>
+<h2>Shikoyatlar</h2><div class="card">${db.reports.length?`<table>${db.reports.map(r=>`<tr><td>${esc((db.jobs.find(j=>j.id===r.j)||{}).title||'(o‘chirilgan)')}</td><td>${esc(r.reason)}</td><td>${r.date}</td><td><button class="btn o s" onclick="delRep('${r.id}')">Hal qilindi</button></td></tr>`).join('')}</table>`:'<span class="m">Shikoyat yo‘q.</span>'}</div>
+<h2>Foydalanuvchilar</h2><div class="card"><table>${db.users.map(x=>`<tr><td>${esc(x.first)} ${esc(x.last)}</td><td>${esc(x.email)}</td><td>${x.role}</td><td>${x.role==='admin'?'':`<button class="btn d s" onclick="delUser('${x.id}')">O‘chirish</button>`}</td></tr>`).join('')}</table></div></div>`}
+function setJob(id,s){db.jobs.find(j=>j.id===id).status=s;sv();toast('Holat yangilandi');route()}
+function cv(){const u=me()||{};
+return `<div class="w" style="max-width:760px"><h2>CV yaratish</h2><form class="card" oninput="cvp()"><div class="two"><div><label>Ism familiya</label><input id="c1" value="${esc(((u.first||'')+' '+(u.last||'')).trim())}"></div><div><label>Kasb</label><input id="c2" value="${esc(u.profession)}"></div><div><label>Telefon</label><input id="c3" value="${esc(u.phone)}"></div><div><label>Pochta</label><input id="c4" value="${esc(u.email)}"></div></div><label>Tajriba</label><textarea id="c5" rows="3">${esc(u.about)}</textarea><label>Ta’lim</label><textarea id="c6" rows="2">${esc(u.edu)}</textarea></form>
+<div class="card" id="cvp" style="margin-top:16px"></div><button class="btn b" style="margin-top:14px" onclick="window.print()">Chop etish / PDF</button></div>`}
+function cvp(){const g=i=>esc(($('#c'+i)||{}).value||'');$('#cvp').innerHTML=`<h2 style="margin:0">${g(1)}</h2><div class="sal">${g(2)}</div><div class="m">${g(3)} ${g(4)}</div><h3>Tajriba</h3><p style="white-space:pre-wrap">${g(5)}</p><h3>Ta’lim</h3><p style="white-space:pre-wrap">${g(6)}</p>`}
+
+let L='uz';try{L=localStorage.getItem('ishtop_l')||'uz'}catch(e){}
+const RU={"Bosh sahifa": "Главная", "Ish qidirish": "Поиск работы", "Kompaniyalar": "Компании", "CV yaratish": "Создать резюме", "Kirish": "Войти", "Ro‘yxatdan o‘tish": "Регистрация", "Kabinet": "Кабинет", "Chiqish": "Выйти", "Orzuingizdagi ishni bugun toping!": "Найдите работу мечты сегодня!", "O‘zbekistondagi minglab vakansiyalar orasidan o‘zingizga mos ishni toping.": "Найдите подходящую работу среди тысяч вакансий Узбекистана.", "Qidirish": "Найти", "Faol vakansiyalar": "Активные вакансии", "Ish topganlar": "Нашли работу", "Yangi vakansiyalar": "Новые вакансии", "Barcha vakansiyalar": "Все вакансии", "Batafsil ko‘rish": "Подробнее", "Filtrlar": "Фильтры", "Qidiruv": "Поиск", "Hudud": "Регион", "Barchasi": "Все", "Ish turi": "Тип занятости", "Tajriba": "Опыт", "Minimal maosh (so‘m)": "Минимальная зарплата (сум)", "Tozalash": "Сбросить", "Barcha hududlar": "Все регионы", "To‘liq stavka": "Полная занятость", "Yarim stavka": "Частичная занятость", "Masofaviy": "Удалённо", "Freelance": "Фриланс", "Tajribasiz": "Без опыта", "1–3 yil": "1–3 года", "3–5 yil": "3–5 лет", "5+ yil": "5+ лет", "Ish haqida": "О работе", "Vazifalar": "Обязанности", "Talablar": "Требования", "Taklif qilinadi": "Мы предлагаем", "Kompaniya haqida": "О компании", "Ariza yuborish": "Откликнуться", "Ariza yuborilgan": "Отклик отправлен", "Saqlab qo‘yish": "Сохранить", "Saqlangan ✓": "Сохранено ✓", "Telegramda ulashish": "Поделиться в Telegram", "Shikoyat": "Пожаловаться", "Elektron pochta": "Электронная почта", "Parol": "Пароль", "Ism": "Имя", "Familiya": "Фамилия", "Telefon": "Телефон", "Men": "Я", "Ish qidiruvchiman": "Ищу работу", "Ish beruvchiman": "Я работодатель", "Profil": "Профиль", "Kasb": "Профессия", "Tajriba (yil)": "Опыт (лет)", "Ta’lim": "Образование", "Saqlash": "Сохранить", "Yangi": "Новый", "Ko‘rildi": "Просмотрено", "Tanlandi": "В шорт-листе", "Rad etildi": "Отклонено", "Ishga olindi": "Принят", "Kutilmoqda": "На модерации", "Tasdiqlangan": "Одобрена", "Rad etilgan": "Отклонена", "Tasdiqlash": "Одобрить", "Rad etish": "Отклонить", "O‘chirish": "Удалить", "Tahrirlash": "Редактировать", "Foydalanuvchilar": "Пользователи", "Vakansiyalar": "Вакансии", "Arizalar": "Заявки", "Shikoyatlar": "Жалобы", "Admin panel": "Админ-панель", "Ish beruvchi kabineti": "Кабинет работодателя", "Kompaniya nomi": "Название компании", "Hali ariza yubormagansiz.": "Вы ещё не отправляли откликов.", "Lavozim yoki kasb": "Должность или профессия", "Lavozim": "Должность", "Chop etish / PDF": "Печать / PDF", "Hech narsa topilmadi. Filtrlarni o‘zgartirib ko‘ring.": "Ничего не найдено. Измените фильтры.", "Hozircha vakansiya yo‘q.": "Вакансий пока нет.", "Vakansiya topilmadi": "Вакансия не найдена", "Avval tizimga kiring": "Сначала войдите в систему", "Ariza yuborildi": "Отклик отправлен", "Profil saqlandi": "Профиль сохранён", "Saqlandi": "Сохранено", "Toshkent": "Ташкент", "Samarqand": "Самарканд", "Buxoro": "Бухара", "Andijon": "Андижан", "Farg‘ona": "Фергана", "Namangan": "Наманган", "Qarshi": "Карши", "Nukus": "Нукус", "Kelishiladi": "Договорная", "Yangilari avval": "Сначала новые", "Maosh bo‘yicha": "По зарплате", "Ko‘proq ko‘rsatish": "Показать ещё", "Qaytarib olish": "Отозвать", "Hal qilindi": "Решено", "CV yuklab olish": "Скачать резюме", "Logotip (PNG/JPG)": "Логотип (PNG/JPG)", "CV fayli (PDF, 1 MB gacha)": "Файл резюме (PDF, до 1 МБ)", "+ Yangi vakansiya": "+ Новая вакансия", "Yangi vakansiya": "Новая вакансия", "Vakansiyani tahrirlash": "Редактирование вакансии", "Hudud ": "Регион", "Maosh (dan)": "Зарплата (от)", "Maosh (gacha)": "Зарплата (до)", "Kompaniya": "Компания", "Ish haqida ": "О работе", "Elektron pochta yoki parol noto‘g‘ri": "Неверная почта или пароль", "Bu pochta allaqachon ro‘yxatdan o‘tgan": "Эта почта уже зарегистрирована", "Hozircha kompaniya yo‘q.": "Компаний пока нет.", "Saqlangan vakansiya yo‘q.": "Нет сохранённых вакансий.", "Hali vakansiya joylashtirmagansiz.": "Вы ещё не размещали вакансий.", "Vakansiya admin tasdiqlagach saytda ko‘rinadi.": "Вакансия появится на сайте после одобрения администратором.", "Shikoyat yo‘q.": "Жалоб нет.", "Holat yangilandi": "Статус обновлён", "Holat o‘zgartirildi": "Статус изменён", "Shikoyat yuborildi": "Жалоба отправлена", "Tasdiqlashni kuting": "Ожидайте одобрения", "Faqat ish beruvchilar uchun": "Только для работодателей", "Faqat ish qidiruvchilar ariza yubora oladi": "Откликаться могут только соискатели", "CV yaratish ": "Создать резюме", "Yangi vakansiyalar ": ""};
+const RR=[[/^(\d+) ta vakansiya topildi$/,'$1 вакансий найдено'],[/^Salom, (.*)!$/,'Здравствуйте, $1!'],[/^Arizalar: (\d+)$/,'Заявок: $1'],[/^Yuborilgan arizalar \((\d+)\)$/,'Отправленные отклики ($1)'],[/^Saqlangan vakansiyalar \((\d+)\)$/,'Сохранённые вакансии ($1)'],[/^(.+) · (\d+) ta vakansiya$/,(m,c,n)=>(RU[c]||c)+' · '+n+' вакансий'],[/^(.*) · ([^·]+) · (\d{4}-\d\d-\d\d)$/,(m,a,c,d)=>a+' · '+(RU[c]||c)+' · '+d],[/^(.*) · ([^·]+)$/,(m,a,c)=>RU[c]?a+' · '+RU[c]:m],[/ so‘m$/,' сум'],[/^Yuklangan: /,'Загружено: '],[/^Hamroh xat:/,'Сопроводительное письмо:']];
+function T(s){const t=s.trim();if(!t)return s;const l=s.slice(0,s.indexOf(t)),r=s.slice(s.indexOf(t)+t.length);if(RU[t])return l+RU[t]+r;for(const[a,b]of RR)if(a.test(t))return l+t.replace(a,b)+r;return s}
+function tr(root=document.body){$('#lg').textContent=L==='ru'?'UZ':'RU';document.documentElement.lang=L;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(n.parentNode.tagName==='SCRIPT')continue;if(n.__o===undefined)n.__o=n.nodeValue;n.nodeValue=L==='ru'?T(n.__o):n.__o}
+root.querySelectorAll('[placeholder],[aria-label]').forEach(e=>['placeholder','aria-label'].forEach(a=>{if(e.hasAttribute(a)){if(e['_'+a]===undefined)e['_'+a]=e.getAttribute(a);e.setAttribute(a,L==='ru'?T(e['_'+a]):e['_'+a])}}))}
+function lang(){L=L==='ru'?'uz':'ru';try{localStorage.setItem('ishtop_l',L)}catch(e){}route()}
+function seo(p,id){let j=p==='job'&&db.jobs.find(x=>x.id===id&&x.status==='approved');document.title=j?j.title+' — '+j.company+' | IshTop.uz':'IshTop.uz — O‘zbekistondagi vakansiyalar';let e=document.getElementById('ld');if(e)e.remove();if(!j)return;e=document.createElement('script');e.id='ld';e.type='application/ld+json';
+e.textContent=JSON.stringify({'@context':'https://schema.org','@type':'JobPosting',title:j.title,description:j.desc,datePosted:j.date,employmentType:{full:'FULL_TIME',part:'PART_TIME',remote:'FULL_TIME',freelance:'CONTRACTOR'}[j.type],hiringOrganization:{'@type':'Organization',name:j.company},jobLocation:{'@type':'Place',address:{'@type':'PostalAddress',addressLocality:j.city,addressCountry:'UZ'}},...(j.type==='remote'?{jobLocationType:'TELECOMMUTE'}:{}),...((j.min||j.max)?{baseSalary:{'@type':'MonetaryAmount',currency:'UZS',value:{'@type':'QuantitativeValue',minValue:+j.min||undefined,maxValue:+j.max||undefined,unitText:'MONTH'}}}:{})});document.head.appendChild(e)}
+function logo(inp){const f=inp.files[0];if(!f)return;const im=new Image,u=URL.createObjectURL(f);im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),k=Math.max(128/im.width,128/im.height);x.fillStyle='#fff';x.fillRect(0,0,128,128);x.drawImage(im,(128-im.width*k)/2,(128-im.height*k)/2,im.width*k,im.height*k);me().logo=c.toDataURL('image/jpeg',.85);sv();toast('Saqlandi');route()};im.onerror=()=>toast('Rasm o‘qilmadi');im.src=u}
+function cvf(inp){const f=inp.files[0];if(!f)return;if(f.size>1048576){inp.value='';return toast('Fayl 1 MB dan oshmasin')}const r=new FileReader;r.onload=()=>{const u=me();u.cvf=r.result;u.cvn=f.name;sv();toast('Saqlandi');route()};r.readAsDataURL(f)}
+function delUser(id){if(!confirm('Foydalanuvchi o‘chirilsinmi?'))return;const mj=db.jobs.filter(j=>j.owner===id).map(j=>j.id);db.users=db.users.filter(u=>u.id!==id);db.jobs=db.jobs.filter(j=>j.owner!==id);db.apps=db.apps.filter(a=>a.u!==id&&!mj.includes(a.j));db.saved=db.saved.filter(x=>x.u!==id);sv();route()}
+function delRep(id){db.reports=db.reports.filter(r=>r.id!==id);sv();route()}
+route();
+</script>
+</body>
+</html>
